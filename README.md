@@ -1,4 +1,3 @@
-````markdown
 # Multithreaded Database Server
 
 A multithreaded client-server application written in C that processes concurrent film database queries using TCP sockets and POSIX threads. The project demonstrates network programming, concurrent request handling, thread synchronization, and inter-process communication in a Linux environment.
