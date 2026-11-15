@@ -70,6 +70,4 @@ cd scripts
 * Thread synchronization using mutexes
 * Memory analysis with Valgrind
 
-```
-```
 
